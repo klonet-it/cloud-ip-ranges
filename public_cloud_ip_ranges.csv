@@ -8207,6 +8207,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 198.41.96.0/24,EC2,us-east-1,,AWS,4
 24.110.8.0/23,EC2,us-east-2,,AWS,4
 56.10.0.0/16,EC2,ap-southeast-1,,AWS,4
+56.244.0.0/16,EC2,ap-south-1,,AWS,4
 204.236.128.0/18,EC2,us-west-1,,AWS,4
 1.178.7.0/24,EC2,eu-west-1,,AWS,4
 3.5.88.0/22,EC2,us-east-2,,AWS,4
