@@ -1480,6 +1480,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 104.255.57.103/32,AMAZON,mx-central-1,,AWS,4
 111.13.171.128/26,AMAZON,GLOBAL,,AWS,4
 3.4.13.32/28,AMAZON,eu-west-1,,AWS,4
+3.33.4.0/24,AMAZON,eu-west-1,,AWS,4
 15.177.82.0/24,AMAZON,ap-southeast-1,,AWS,4
 15.181.80.0/20,AMAZON,us-east-1,,AWS,4
 15.230.15.126/31,AMAZON,eu-central-1,,AWS,4
@@ -4441,6 +4442,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 15.230.4.154/31,AMAZON,ap-southeast-1,,AWS,4
 15.230.79.128/26,AMAZON,ca-central-1,,AWS,4
 15.230.149.4/31,AMAZON,ap-southeast-2,,AWS,4
+35.34.107.0/24,AMAZON,eu-west-1,,AWS,4
 52.93.99.0/24,AMAZON,ap-south-1,,AWS,4
 52.93.127.71/32,AMAZON,sa-east-1,,AWS,4
 52.94.249.240/28,AMAZON,eu-south-2,,AWS,4
@@ -4541,6 +4543,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 51.118.0.0/16,AMAZON,eu-south-1,,AWS,4
 52.93.153.66/32,AMAZON,eu-west-2,,AWS,4
 54.239.106.0/23,AMAZON,eu-central-1,,AWS,4
+69.107.13.216/29,AMAZON,eu-west-1,,AWS,4
 71.132.0.0/18,AMAZON,cn-north-1,,AWS,4
 80.126.2.0/24,AMAZON,ap-east-1,,AWS,4
 96.0.136.0/21,AMAZON,ap-southeast-1,,AWS,4
@@ -5933,6 +5936,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 54.239.1.192/28,AMAZON,eu-south-2,,AWS,4
 63.246.114.0/23,AMAZON,GLOBAL,,AWS,4
 69.107.9.224/29,AMAZON,ap-southeast-2,,AWS,4
+69.107.13.208/29,AMAZON,eu-west-1,,AWS,4
 95.40.0.0/15,AMAZON,ap-east-1,,AWS,4
 99.77.246.0/24,AMAZON,eu-north-1,,AWS,4
 136.18.32.0/24,AMAZON,us-east-1,,AWS,4
@@ -6148,6 +6152,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 3.4.12.42/32,AMAZON,us-west-2,,AWS,4
 13.248.69.0/24,AMAZON,ap-northeast-1,,AWS,4
 15.230.9.14/31,AMAZON,eu-west-2,,AWS,4
+35.34.108.0/24,AMAZON,eu-west-1,,AWS,4
 52.18.0.0/15,AMAZON,eu-west-1,,AWS,4
 52.93.76.0/24,AMAZON,us-east-1,,AWS,4
 52.93.91.99/32,AMAZON,us-east-1,,AWS,4
@@ -6757,6 +6762,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 65.2.14.0/23,AMAZON,ap-south-1,,AWS,4
 65.2.16.0/23,AMAZON,ap-south-1,,AWS,4
 65.2.192.0/26,AMAZON,ap-south-1,,AWS,4
+16.113.212.0/23,AMAZON,ap-south-2,,AWS,4
 16.113.58.0/23,AMAZON,ap-south-2,,AWS,4
 18.60.125.0/24,AMAZON,ap-south-2,,AWS,4
 18.60.127.0/24,AMAZON,ap-south-2,,AWS,4
@@ -7017,6 +7023,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 15.236.231.0/26,AMAZON,eu-west-3,,AWS,4
 15.236.231.64/26,AMAZON,eu-west-3,,AWS,4
 35.180.244.0/23,AMAZON,eu-west-3,,AWS,4
+16.164.226.0/23,AMAZON,il-central-1,,AWS,4
 51.16.103.128/25,AMAZON,il-central-1,,AWS,4
 51.16.104.0/23,AMAZON,il-central-1,,AWS,4
 51.16.204.0/24,AMAZON,il-central-1,,AWS,4
@@ -7123,6 +7130,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 32.201.196.0/23,AMAZON,us-east-1,,AWS,4
 32.201.88.0/23,AMAZON,us-east-1,,AWS,4
 32.202.236.0/23,AMAZON,us-east-1,,AWS,4
+32.203.32.0/23,AMAZON,us-east-1,,AWS,4
 44.199.180.0/23,AMAZON,us-east-1,,AWS,4
 44.199.222.128/26,AMAZON,us-east-1,,AWS,4
 44.202.79.128/25,AMAZON,us-east-1,,AWS,4
@@ -10206,6 +10214,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 99.83.98.0/24,GLOBALACCELERATOR,us-west-1,,AWS,4
 75.2.0.0/17,GLOBALACCELERATOR,GLOBAL,,AWS,4
 99.83.104.0/24,GLOBALACCELERATOR,ap-southeast-1,,AWS,4
+35.34.107.0/24,GLOBALACCELERATOR,eu-west-1,,AWS,4
 93.77.128.0/19,GLOBALACCELERATOR,GLOBAL,,AWS,4
 99.82.160.0/24,GLOBALACCELERATOR,ap-south-1,,AWS,4
 13.248.108.0/24,GLOBALACCELERATOR,us-east-1,,AWS,4
@@ -10250,6 +10259,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 13.248.126.0/24,GLOBALACCELERATOR,ca-central-1,,AWS,4
 3.2.55.0/24,GLOBALACCELERATOR,us-west-2,,AWS,4
 13.248.116.0/24,GLOBALACCELERATOR,us-east-1,,AWS,4
+35.34.108.0/24,GLOBALACCELERATOR,eu-west-1,,AWS,4
 3.33.128.0/17,GLOBALACCELERATOR,GLOBAL,,AWS,4
 35.54.16.0/20,GLOBALACCELERATOR,GLOBAL,,AWS,4
 13.248.101.0/24,GLOBALACCELERATOR,eu-west-2,,AWS,4
@@ -128986,6 +128996,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 2a05:d07d:4800::/40,AMAZON,eu-central-1,,AWS,6
 2a05:d07f:a000::/40,AMAZON,eu-south-1,,AWS,6
 2406:da12:8000::/36,AMAZON,ap-southeast-6,,AWS,6
+2600:1f01:4956::/47,AMAZON,eu-west-1,,AWS,6
 2600:1fe2:6000::/40,AMAZON,us-east-2,,AWS,6
 2600:f0f0:818f::/48,AMAZON,us-west-1,,AWS,6
 2605:b140:9900::/48,AMAZON,eu-central-1,,AWS,6
