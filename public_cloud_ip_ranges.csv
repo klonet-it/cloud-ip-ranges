@@ -4834,6 +4834,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 52.93.178.145/32,AMAZON,us-west-1,,AWS,4
 52.93.193.192/32,AMAZON,ca-central-1,,AWS,4
 52.219.220.0/23,AMAZON,us-west-1,,AWS,4
+64.27.3.0/24,AMAZON,us-west-2,,AWS,4
 69.107.3.176/29,AMAZON,us-east-1,,AWS,4
 72.44.32.0/19,AMAZON,us-east-1,,AWS,4
 104.255.59.239/32,AMAZON,ap-southeast-6,,AWS,4
@@ -5194,6 +5195,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 54.222.92.0/22,AMAZON,cn-north-1,,AWS,4
 54.239.192.0/19,AMAZON,GLOBAL,,AWS,4
 56.240.0.0/16,AMAZON,eu-central-2,,AWS,4
+64.27.10.0/24,AMAZON,us-west-2,,AWS,4
 98.130.0.0/16,AMAZON,ap-south-2,,AWS,4
 99.82.162.0/24,AMAZON,eu-west-1,,AWS,4
 104.255.57.167/32,AMAZON,us-east-2,,AWS,4
@@ -5719,7 +5721,6 @@ prefix,service,region,networkFeatures,platform,ip_version
 54.240.200.0/24,AMAZON,ap-northeast-1,,AWS,4
 54.253.0.0/16,AMAZON,ap-southeast-2,,AWS,4
 96.0.120.0/21,AMAZON,ap-southeast-1,,AWS,4
-103.14.4.0/23,AMAZON,us-east-2,,AWS,4
 150.222.15.127/32,AMAZON,us-east-1,,AWS,4
 150.222.48.64/27,AMAZON,eu-south-1,,AWS,4
 150.222.234.66/31,AMAZON,us-west-1,,AWS,4
@@ -6844,6 +6845,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 43.217.174.0/23,AMAZON,ap-southeast-5,,AWS,4
 56.68.36.0/23,AMAZON,ap-southeast-5,,AWS,4
 56.69.112.0/23,AMAZON,ap-southeast-5,,AWS,4
+56.70.108.0/23,AMAZON,ap-southeast-5,,AWS,4
 3.102.47.0/24,AMAZON,ap-southeast-6,,AWS,4
 3.102.48.0/24,AMAZON,ap-southeast-6,,AWS,4
 3.102.49.0/24,AMAZON,ap-southeast-6,,AWS,4
@@ -6916,6 +6918,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 63.187.228.0/23,AMAZON,eu-central-1,,AWS,4
 63.188.234.0/23,AMAZON,eu-central-1,,AWS,4
 63.189.138.128/26,AMAZON,eu-central-1,,AWS,4
+16.18.246.0/23,AMAZON,eu-central-2,,AWS,4
 16.62.140.0/25,AMAZON,eu-central-2,,AWS,4
 16.62.140.128/25,AMAZON,eu-central-2,,AWS,4
 16.62.141.0/24,AMAZON,eu-central-2,,AWS,4
@@ -7096,6 +7099,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 83.160.95.0/24,AMAZON,sa-west-1,,AWS,4
 83.160.96.0/24,AMAZON,sa-west-1,,AWS,4
 83.160.97.0/24,AMAZON,sa-west-1,,AWS,4
+83.161.62.0/23,AMAZON,sa-west-1,,AWS,4
 100.27.238.0/23,AMAZON,us-east-1,,AWS,4
 100.28.206.0/24,AMAZON,us-east-1,,AWS,4
 100.28.208.0/23,AMAZON,us-east-1,,AWS,4
@@ -7134,6 +7138,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 32.201.88.0/23,AMAZON,us-east-1,,AWS,4
 32.202.236.0/23,AMAZON,us-east-1,,AWS,4
 32.203.32.0/23,AMAZON,us-east-1,,AWS,4
+32.203.36.0/23,AMAZON,us-east-1,,AWS,4
 44.199.180.0/23,AMAZON,us-east-1,,AWS,4
 44.199.222.128/26,AMAZON,us-east-1,,AWS,4
 44.202.79.128/25,AMAZON,us-east-1,,AWS,4
@@ -9303,6 +9308,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 51.92.0.0/16,EC2,eu-south-2,,AWS,4
 52.60.0.0/16,EC2,ca-central-1,,AWS,4
 52.78.0.0/16,EC2,ap-northeast-2,,AWS,4
+64.27.3.0/24,EC2,us-west-2,,AWS,4
 72.44.32.0/19,EC2,us-east-1,,AWS,4
 216.244.48.0/20,EC2,ap-northeast-1,,AWS,4
 1.178.26.0/24,EC2,ca-west-1,,AWS,4
@@ -9424,6 +9430,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 35.50.209.0/24,EC2,me-south-1,,AWS,4
 52.62.0.0/15,EC2,ap-southeast-2,,AWS,4
 52.94.249.224/28,EC2,me-central-1,,AWS,4
+64.27.10.0/24,EC2,us-west-2,,AWS,4
 98.130.0.0/16,EC2,ap-south-2,,AWS,4
 184.32.0.0/14,EC2,us-west-2,,AWS,4
 16.50.0.0/15,EC2,ap-southeast-4,,AWS,4
@@ -9591,7 +9598,6 @@ prefix,service,region,networkFeatures,platform,ip_version
 52.94.249.96/28,EC2,ap-northeast-3,,AWS,4
 54.253.0.0/16,EC2,ap-southeast-2,,AWS,4
 96.0.120.0/21,EC2,ap-southeast-1,,AWS,4
-103.14.4.0/23,EC2,us-east-2,,AWS,4
 198.41.100.0/24,EC2,us-east-1,,AWS,4
 216.244.4.0/24,EC2,ap-northeast-2,,AWS,4
 3.5.126.0/23,EC2,eu-south-2,,AWS,4
@@ -115597,6 +115603,8 @@ prefix,service,region,networkFeatures,platform,ip_version
 104.28.141.18/32,,IN-MH,,Icloud,4
 104.28.141.19/32,,EC-G,,Icloud,4
 104.28.141.20/32,,IQ-AR,,Icloud,4
+104.28.141.21/32,,US-IL,,Icloud,4
+104.28.141.22/32,,NL-NH,,Icloud,4
 104.28.141.23/32,,HK,,Icloud,4
 104.28.141.24/32,,HK,,Icloud,4
 104.28.141.25/32,,HK,,Icloud,4
@@ -115649,6 +115657,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 104.28.141.72/32,,US-MA,,Icloud,4
 104.28.141.73/32,,PK,,Icloud,4
 104.28.141.74/32,,PK,,Icloud,4
+104.28.141.75/32,,DE-HE,,Icloud,4
 104.28.141.76/32,,IN,,Icloud,4
 104.28.141.77/32,,DE-BY,,Icloud,4
 104.28.141.78/32,,DE-BY,,Icloud,4
@@ -115701,6 +115710,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 104.28.141.125/32,,JP,,Icloud,4
 104.28.141.126/32,,JP,,Icloud,4
 104.28.141.127/32,,AR-B,,Icloud,4
+104.28.141.128/32,,DE-HE,,Icloud,4
 104.28.141.129/32,,SG,,Icloud,4
 104.28.141.130/32,,SG,,Icloud,4
 104.28.141.131/32,,SG,,Icloud,4
@@ -115708,6 +115718,8 @@ prefix,service,region,networkFeatures,platform,ip_version
 104.28.141.133/32,,SG,,Icloud,4
 104.28.141.134/32,,SG,,Icloud,4
 104.28.141.135/32,,SG,,Icloud,4
+104.28.141.136/32,,DE-HE,,Icloud,4
+104.28.141.137/32,,DE-HE,,Icloud,4
 104.28.141.138/32,,JP-12,,Icloud,4
 104.28.141.139/32,,JP-12,,Icloud,4
 104.28.141.140/32,,JP-12,,Icloud,4
@@ -115843,6 +115855,9 @@ prefix,service,region,networkFeatures,platform,ip_version
 104.28.142.15/32,,CL-RM,,Icloud,4
 104.28.142.16/32,,CL-RM,,Icloud,4
 104.28.142.17/32,,NA-KH,,Icloud,4
+104.28.142.18/32,,SE-AB,,Icloud,4
+104.28.142.19/32,,SE-AB,,Icloud,4
+104.28.142.20/32,,AZ,,Icloud,4
 104.28.142.21/32,,TR-34,,Icloud,4
 104.28.142.22/32,,RO-B,,Icloud,4
 104.28.142.23/32,,DZ-23,,Icloud,4
