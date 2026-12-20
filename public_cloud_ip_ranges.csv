@@ -6849,6 +6849,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 56.68.36.0/23,AMAZON,ap-southeast-5,,AWS,4
 56.69.112.0/23,AMAZON,ap-southeast-5,,AWS,4
 56.70.108.0/23,AMAZON,ap-southeast-5,,AWS,4
+182.24.66.0/23,AMAZON,ap-southeast-6,,AWS,4
 3.102.47.0/24,AMAZON,ap-southeast-6,,AWS,4
 3.102.48.0/24,AMAZON,ap-southeast-6,,AWS,4
 3.102.49.0/24,AMAZON,ap-southeast-6,,AWS,4
@@ -7080,6 +7081,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 78.13.188.0/23,AMAZON,mx-central-1,,AWS,4
 78.13.88.0/23,AMAZON,mx-central-1,,AWS,4
 78.14.116.0/23,AMAZON,mx-central-1,,AWS,4
+78.15.26.0/23,AMAZON,mx-central-1,,AWS,4
 15.228.1.128/26,AMAZON,sa-east-1,,AWS,4
 15.228.1.192/26,AMAZON,sa-east-1,,AWS,4
 15.228.1.64/26,AMAZON,sa-east-1,,AWS,4
