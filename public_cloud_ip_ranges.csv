@@ -11549,6 +11549,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 32.202.228.0/22,EFS,us-east-1,,AWS,4
 32.202.232.0/23,EFS,us-east-1,,AWS,4
 32.202.234.0/23,EFS,us-east-1,,AWS,4
+32.203.38.0/23,EFS,us-east-1,,AWS,4
 13.185.168.0/23,EFS,us-east-2,,AWS,4
 77.112.112.0/22,EFS,us-east-2,,AWS,4
 77.112.12.0/22,EFS,us-east-2,,AWS,4
