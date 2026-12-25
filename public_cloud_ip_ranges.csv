@@ -7109,6 +7109,7 @@ prefix,service,region,networkFeatures,platform,ip_version
 83.160.96.0/24,AMAZON,sa-west-1,,AWS,4
 83.160.97.0/24,AMAZON,sa-west-1,,AWS,4
 83.161.62.0/23,AMAZON,sa-west-1,,AWS,4
+83.161.70.0/23,AMAZON,sa-west-1,,AWS,4
 100.27.238.0/23,AMAZON,us-east-1,,AWS,4
 100.28.206.0/24,AMAZON,us-east-1,,AWS,4
 100.28.208.0/23,AMAZON,us-east-1,,AWS,4
